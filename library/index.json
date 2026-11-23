@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-16T12:18:44Z",
-  "notice": "共 169 条，可用 69 条（2026-11-16T12:18:44Z 自动体检）",
+  "updatedAt": "2026-11-23T13:55:20Z",
+  "notice": "共 169 条，可用 63 条（2026-11-23T13:55:20Z 自动体检）",
   "sources": [
     {
       "id": "quandouyao-v3.0.0-tss",
@@ -276,7 +276,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-ciallo-0721-opt",
@@ -1135,7 +1136,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-2",
@@ -1148,7 +1150,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-1-0-1",
@@ -1655,14 +1658,15 @@
       "author": "w",
       "description": "后续更新，请关注微信公众号: 洛雪科技",
       "version": "7",
-      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js",
+      "scriptUrl": "https://raw.githubusercontent.com/Phoenix-Lk0/lx-music-mobile/main/library/scripts/mirror/pd-lx.js",
       "homepage": "https://github.com/pdone/lx-music-source",
       "tags": [
         "第三方"
       ],
       "status": "ok",
       "mirrorUrl": "https://raw.githubusercontent.com/Phoenix-Lk0/lx-music-mobile/main/library/scripts/mirror/pd-lx.js",
-      "originUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js"
+      "originUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js",
+      "failedOver": "2026-11-23"
     },
     {
       "id": "col-7",
@@ -1702,7 +1706,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-6",
@@ -1715,7 +1720,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-5",
@@ -1741,7 +1747,8 @@
       "tags": [
         "pdone"
       ],
-      "status": "ok"
+      "status": "dead",
+      "deadSince": "2026-11-23"
     },
     {
       "id": "col-0-0-1",
